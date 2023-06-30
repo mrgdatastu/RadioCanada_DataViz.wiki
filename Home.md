@@ -2,9 +2,9 @@
 
 Our project is focused on visualizing the user journey to create an account on Radio Canada's platform, including the utilization of referral codes, visit times, and establishing connections. By analyzing and visualizing these aspects, we strive to improve user experience, optimize the account creation process, and identify key connections between user actions.
 
-[Online Demo](https://radiocanada.onrender.com/)
+### [Online Demo](https://radiocanada.onrender.com/)
 
-[Video](https://drive.google.com/file/d/1RW9Bjc8PSskIAyp9ChgZ_3DWjzqQyGdH/view?usp=sharing)
+### [Video](https://drive.google.com/file/d/1RW9Bjc8PSskIAyp9ChgZ_3DWjzqQyGdH/view?usp=sharing)
 
 
 ## Polar Chart
